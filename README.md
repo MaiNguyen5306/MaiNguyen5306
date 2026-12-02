@@ -1,14 +1,13 @@
 <p align="center">
-  <img src="assets/scenic-banner.png" alt="Pink wildflowers framing green mountain ridges and a cloud-filled valley" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-name-dark.svg">
+    <img src="assets/profile-name-light.svg" alt="Mai Nguyen" width="400">
+  </picture>
 </p>
-
-<h3 align="center">Mai Nguyen</h3>
 <p align="center">
   <img src="assets/divider.svg" alt="" width="1200">
 </p>
-<p align="center">
-  <strong>Mathematics · Statistics · Data Analytics · Business Analytics · Financial Risk</strong>
-</p>
+<h3 align="center">Mathematics · Statistics · Data Analytics · Business Analytics · Financial Risk</h3>
 
 ## About Me
 
@@ -69,42 +68,43 @@ Fascinated by patterns, probabilities, and the beautifully irrational nature of 
 
 <p align="center">
   <sub>
-    <img src="assets/toolkit/legend/frost.svg" alt="">&nbsp;Statistical &amp; Analytical Methods<br>
-    <img src="assets/toolkit/legend/sugar.svg" alt="">&nbsp;Business &amp; Financial Analytics
+    <img src="assets/toolkit/legend/frost.svg" alt="">&nbsp;Statistical &amp; Analytical Methods &nbsp;&nbsp; <img src="assets/toolkit/legend/sugar.svg" alt="">&nbsp;Business &amp; Financial Analytics
   </sub>
 </p>
 
 ## Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/MaiNguyen5306/freddie-mac-credit-risk">Freddie Mac Credit Risk</a></h3>
-      <p>Built a 24-month mortgage default model from Freddie Mac loan data, with leakage checks, out-of-time validation, and risk-decile analysis.</p>
-      <p><img src="assets/featured/python.svg" alt="Python"> <img src="assets/featured/scikit-learn.svg" alt="scikit-learn"> <img src="assets/featured/logistic-regression.svg" alt="Logistic Regression"></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/MaiNguyen5306/king-county-health-nonprofits">King County Health Nonprofits</a></h3>
-      <p>Built a balanced panel from IRS Form 990 filings to compare revenue, expenses, operating margins, and financial concentration across health nonprofits.</p>
-      <p><img src="assets/featured/form-990.svg" alt="Form 990"> <img src="assets/featured/balanced-panel.svg" alt="Balanced Panel"> <img src="assets/featured/streamlit.svg" alt="Streamlit"></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/MaiNguyen5306/seattle-business-license-analysis">Seattle Business License Analysis</a></h3>
-      <p>Analyzed Seattle’s active business licenses by industry, ownership, age, and ZIP code, then cross-checked SQL results in Excel and published Tableau dashboards.</p>
-      <p><img src="assets/featured/mysql.svg" alt="MySQL"> <img src="assets/featured/excel.svg" alt="Excel"> <img src="assets/featured/tableau.svg" alt="Tableau"></p>
-      <p><a href="https://public.tableau.com/views/seattle_business_license_dashboard/SeattleBusinessLicenseDashboard">Explore the Tableau dashboard</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Esmosaku/privacyLab">PrivacyLab</a></h3>
-      <p><sub>DubHacks 2026 · Collaborative project</sub></p>
-      <p>Built Experiment Lab charts using teammates’ fraud-model results and contributed interface updates and round-outcome logic to the Strategy Room simulation.</p>
-      <p><img src="assets/featured/typescript.svg" alt="TypeScript"> <img src="assets/featured/react.svg" alt="React"> <img src="assets/featured/recharts.svg" alt="Recharts"></p>
-      <p><a href="https://www.makeprivacy.work/">Open the live demo</a></p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/MaiNguyen5306/freddie-mac-credit-risk">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/featured/cards/freddie-mac-credit-risk-dark.svg">
+      <img src="assets/featured/cards/freddie-mac-credit-risk-light.svg" alt="Freddie Mac Credit Risk. Built a 24-month mortgage default model from Freddie Mac loan data, with leakage checks, out-of-time validation, and risk-decile analysis. Technologies: Python, scikit-learn, Logistic Regression." width="48%">
+    </picture>
+  </a>
+  <a href="https://github.com/MaiNguyen5306/king-county-health-nonprofits">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/featured/cards/king-county-health-nonprofits-dark.svg">
+      <img src="assets/featured/cards/king-county-health-nonprofits-light.svg" alt="King County Health Nonprofits. Built a balanced panel from IRS Form 990 filings to compare revenue, expenses, operating margins, and financial concentration across health nonprofits. Technologies: Form 990, Balanced Panel, Streamlit." width="48%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/MaiNguyen5306/seattle-business-license-analysis">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/featured/cards/seattle-business-license-analysis-dark.svg">
+      <img src="assets/featured/cards/seattle-business-license-analysis-light.svg" alt="Seattle Business License Analysis. Analyzed Seattle’s active business licenses by industry, ownership, age, and ZIP code, then cross-checked SQL results in Excel and published Tableau dashboards. Technologies: MySQL, Excel, Tableau." width="48%">
+    </picture>
+  </a>
+  <a href="https://github.com/Esmosaku/privacyLab">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/featured/cards/privacylab-dark.svg">
+      <img src="assets/featured/cards/privacylab-light.svg" alt="PrivacyLab. DubHacks 2026 · Collaborative project. Built Experiment Lab charts using teammates’ fraud-model results and contributed interface updates and round-outcome logic to the Strategy Room simulation. Technologies: TypeScript, React, Recharts." width="48%">
+    </picture>
+  </a>
+</p>
+
+<p align="center"><a href="https://public.tableau.com/views/seattle_business_license_dashboard/SeattleBusinessLicenseDashboard">Explore the Tableau dashboard</a> &nbsp;·&nbsp; <a href="https://www.makeprivacy.work/">Open the live demo</a></p>
 
 ## Currently in Progress
 

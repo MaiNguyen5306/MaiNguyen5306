@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="208" viewBox="0 0 420 208" role="img" aria-labelledby="title desc">
+  <title id="title">PrivacyLab</title>
+  <desc id="desc">PrivacyLab. DubHacks 2026 · Collaborative project. Built Experiment Lab charts using teammates’ fraud-model results and contributed interface updates and round-outcome logic to the Strategy Room simulation. Technologies: TypeScript, React, Recharts.</desc>
+  <rect x="6" y="6" width="408" height="196" rx="8" fill="none" stroke="#A3577E" stroke-width="1.5"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="25" y="42" font-size="20" font-weight="650" fill="#0969DA">PrivacyLab</text>
+    <text x="25" y="65" font-size="13" fill="#59636E">DubHacks 2026 · Collaborative project</text>
+    <text x="25" y="91" font-size="15" fill="#1F2328">Built Experiment Lab charts using teammates’</text>
+    <text x="25" y="111" font-size="15" fill="#1F2328">fraud-model results and contributed interface</text>
+    <text x="25" y="131" font-size="15" fill="#1F2328">updates and round-outcome logic to the Strategy</text>
+    <text x="25" y="151" font-size="15" fill="#1F2328">Room simulation.</text>
+  </g>
+  <g transform="translate(25 168)">
+    <rect x="0.5" y="2" width="90" height="23" rx="11.5" fill="#F4ECF1" stroke="#A3577E" stroke-width="1"></rect>
+    <text x="45.5" y="18" fill="#3D1530" text-anchor="middle" font-family="system-ui, -apple-system, &#x27;Segoe UI&#x27;, sans-serif" font-size="12" font-weight="650">TypeScript</text>
+  </g>
+  <g transform="translate(122 168)">
+    <rect x="0.5" y="2" width="55" height="23" rx="11.5" fill="#F4ECF1" stroke="#A3577E" stroke-width="1"></rect>
+    <text x="28" y="18" fill="#3D1530" text-anchor="middle" font-family="system-ui, -apple-system, &#x27;Segoe UI&#x27;, sans-serif" font-size="12" font-weight="650">React</text>
+  </g>
+  <g transform="translate(184 168)">
+    <rect x="0.5" y="2" width="76" height="23" rx="11.5" fill="#F4ECF1" stroke="#A3577E" stroke-width="1"></rect>
+    <text x="38.5" y="18" fill="#3D1530" text-anchor="middle" font-family="system-ui, -apple-system, &#x27;Segoe UI&#x27;, sans-serif" font-size="12" font-weight="650">Recharts</text>
+  </g>
+</svg>
