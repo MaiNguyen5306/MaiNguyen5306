@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-name-dark.svg">
-    <img src="assets/profile-name-light.svg" alt="Mai Nguyen" width="400">
-  </picture>
+  <img src="assets/profile-name-light.svg#gh-light-mode-only" alt="Mai Nguyen" width="400"><img src="assets/profile-name-dark.svg#gh-dark-mode-only" alt="Mai Nguyen" width="400">
 </p>
 <p align="center">
   <img src="assets/divider.svg" alt="" width="1200">
@@ -75,33 +72,13 @@ Fascinated by patterns, probabilities, and the beautifully irrational nature of 
 ## Featured Projects
 
 <p align="center">
-  <a href="https://github.com/MaiNguyen5306/freddie-mac-credit-risk">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/featured/cards/freddie-mac-credit-risk-dark.svg">
-      <img src="assets/featured/cards/freddie-mac-credit-risk-light.svg" alt="Freddie Mac Credit Risk. Built a 24-month mortgage default model from Freddie Mac loan data, with leakage checks, out-of-time validation, and risk-decile analysis. Technologies: Python, scikit-learn, Logistic Regression." width="48%">
-    </picture>
-  </a>
-  <a href="https://github.com/MaiNguyen5306/king-county-health-nonprofits">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/featured/cards/king-county-health-nonprofits-dark.svg">
-      <img src="assets/featured/cards/king-county-health-nonprofits-light.svg" alt="King County Health Nonprofits. Built a balanced panel from IRS Form 990 filings to compare revenue, expenses, operating margins, and financial concentration across health nonprofits. Technologies: Form 990, Balanced Panel, Streamlit." width="48%">
-    </picture>
-  </a>
+  <a href="https://github.com/MaiNguyen5306/freddie-mac-credit-risk"><img src="assets/featured/cards/freddie-mac-credit-risk-light.svg#gh-light-mode-only" alt="Freddie Mac Credit Risk. Built a 24-month mortgage default model from Freddie Mac loan data, with leakage checks, out-of-time validation, and risk-decile analysis. Technologies: Python, scikit-learn, Logistic Regression." width="48%"><img src="assets/featured/cards/freddie-mac-credit-risk-dark.svg#gh-dark-mode-only" alt="Freddie Mac Credit Risk. Built a 24-month mortgage default model from Freddie Mac loan data, with leakage checks, out-of-time validation, and risk-decile analysis. Technologies: Python, scikit-learn, Logistic Regression." width="48%"></a>
+  <a href="https://github.com/MaiNguyen5306/king-county-health-nonprofits"><img src="assets/featured/cards/king-county-health-nonprofits-light.svg#gh-light-mode-only" alt="King County Health Nonprofits. Built a balanced panel from IRS Form 990 filings to compare revenue, expenses, operating margins, and financial concentration across health nonprofits. Technologies: Form 990, Balanced Panel, Streamlit." width="48%"><img src="assets/featured/cards/king-county-health-nonprofits-dark.svg#gh-dark-mode-only" alt="King County Health Nonprofits. Built a balanced panel from IRS Form 990 filings to compare revenue, expenses, operating margins, and financial concentration across health nonprofits. Technologies: Form 990, Balanced Panel, Streamlit." width="48%"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/MaiNguyen5306/seattle-business-license-analysis">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/featured/cards/seattle-business-license-analysis-dark.svg">
-      <img src="assets/featured/cards/seattle-business-license-analysis-light.svg" alt="Seattle Business License Analysis. Analyzed Seattle’s active business licenses by industry, ownership, age, and ZIP code, then cross-checked SQL results in Excel and published Tableau dashboards. Technologies: MySQL, Excel, Tableau." width="48%">
-    </picture>
-  </a>
-  <a href="https://github.com/Esmosaku/privacyLab">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/featured/cards/privacylab-dark.svg">
-      <img src="assets/featured/cards/privacylab-light.svg" alt="PrivacyLab. DubHacks 2026 · Collaborative project. Built Experiment Lab charts using teammates’ fraud-model results and contributed interface updates and round-outcome logic to the Strategy Room simulation. Technologies: TypeScript, React, Recharts." width="48%">
-    </picture>
-  </a>
+  <a href="https://github.com/MaiNguyen5306/seattle-business-license-analysis"><img src="assets/featured/cards/seattle-business-license-analysis-light.svg#gh-light-mode-only" alt="Seattle Business License Analysis. Analyzed Seattle’s active business licenses by industry, ownership, age, and ZIP code, then cross-checked SQL results in Excel and published Tableau dashboards. Technologies: MySQL, Excel, Tableau." width="48%"><img src="assets/featured/cards/seattle-business-license-analysis-dark.svg#gh-dark-mode-only" alt="Seattle Business License Analysis. Analyzed Seattle’s active business licenses by industry, ownership, age, and ZIP code, then cross-checked SQL results in Excel and published Tableau dashboards. Technologies: MySQL, Excel, Tableau." width="48%"></a>
+  <a href="https://github.com/Esmosaku/privacyLab"><img src="assets/featured/cards/privacylab-light.svg#gh-light-mode-only" alt="PrivacyLab. DubHacks 2026 · Collaborative project. Built Experiment Lab charts using teammates’ fraud-model results and contributed interface updates and round-outcome logic to the Strategy Room simulation. Technologies: TypeScript, React, Recharts." width="48%"><img src="assets/featured/cards/privacylab-dark.svg#gh-dark-mode-only" alt="PrivacyLab. DubHacks 2026 · Collaborative project. Built Experiment Lab charts using teammates’ fraud-model results and contributed interface updates and round-outcome logic to the Strategy Room simulation. Technologies: TypeScript, React, Recharts." width="48%"></a>
 </p>
 
 <p align="center"><a href="https://public.tableau.com/views/seattle_business_license_dashboard/SeattleBusinessLicenseDashboard">Explore the Tableau dashboard</a> &nbsp;·&nbsp; <a href="https://www.makeprivacy.work/">Open the live demo</a></p>
