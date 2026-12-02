@@ -1,4 +1,11 @@
-<h1 align="center">Mai Nguyen</h1>
+<p align="center">
+  <img src="assets/scenic-banner.png" alt="Pink wildflowers framing green mountain ridges and a cloud-filled valley" width="100%">
+</p>
+
+<h3 align="center">Mai Nguyen</h3>
+<p align="center">
+  <img src="assets/divider.svg" alt="" width="1200">
+</p>
 <p align="center">
   <strong>Mathematics · Statistics · Data Analytics · Business Analytics · Financial Risk</strong>
 </p>
@@ -9,96 +16,98 @@ Fascinated by patterns, probabilities, and the beautifully irrational nature of 
 
 ## Technical Toolkit
 
-### Languages & Databases
+<p align="center">
+  <img src="assets/toolkit/languages/python.svg" alt="Python">
+  <img src="assets/toolkit/languages/sql.svg" alt="SQL">
+  <img src="assets/toolkit/visualization/excel.svg" alt="Excel">
+  <img src="assets/toolkit/visualization/tableau.svg" alt="Tableau">
+  <img src="assets/toolkit/data/pandas.svg" alt="pandas">
+  <img src="assets/toolkit/data/scikit-learn.svg" alt="scikit-learn">
+  <img src="assets/toolkit/languages/mysql.svg" alt="MySQL">
+  <img src="assets/toolkit/data/numpy.svg" alt="NumPy">
+  <img src="assets/toolkit/visualization/plotly.svg" alt="Plotly">
+  <img src="assets/toolkit/workflow/git-github.svg" alt="Git / GitHub">
+  <img src="assets/toolkit/visualization/streamlit.svg" alt="Streamlit">
+  <img src="assets/toolkit/languages/duckdb.svg" alt="DuckDB">
+  <img src="assets/toolkit/data/pyarrow.svg" alt="PyArrow">
+  <img src="assets/toolkit/workflow/react.svg" alt="React">
+  <img src="assets/toolkit/visualization/matplotlib.svg" alt="Matplotlib">
+  <img src="assets/toolkit/languages/typescript.svg" alt="TypeScript">
+  <img src="assets/toolkit/data/parquet.svg" alt="Parquet">
+  <img src="assets/toolkit/visualization/seaborn.svg" alt="Seaborn">
+  <img src="assets/toolkit/languages/javascript.svg" alt="JavaScript">
+  <img src="assets/toolkit/visualization/recharts.svg" alt="Recharts">
+  <img src="assets/toolkit/languages/html.svg" alt="HTML">
+  <img src="assets/toolkit/languages/css.svg" alt="CSS">
+</p>
 
-![Python](assets/toolkit/languages/python.svg) ![SQL](assets/toolkit/languages/sql.svg) ![MySQL](assets/toolkit/languages/mysql.svg) ![DuckDB](assets/toolkit/languages/duckdb.svg) ![JavaScript](assets/toolkit/languages/javascript.svg)
-![TypeScript](assets/toolkit/languages/typescript.svg) ![HTML](assets/toolkit/languages/html.svg) ![CSS](assets/toolkit/languages/css.svg)
+<p align="center">
+  <sub>
+    <img src="assets/toolkit/legend/plum.svg" alt="">&#8288;&nbsp;Languages&nbsp;&amp;&nbsp;Databases &ensp;
+    <img src="assets/toolkit/legend/sugar.svg" alt="">&#8288;&nbsp;Data&nbsp;Science&nbsp;&amp;&nbsp;Processing &ensp;
+    <img src="assets/toolkit/legend/sugar-plum.svg" alt="">&#8288;&nbsp;Visualization&nbsp;&amp;&nbsp;BI &ensp;
+    <img src="assets/toolkit/legend/frost.svg" alt="">&#8288;&nbsp;Development&nbsp;&amp;&nbsp;Workflow
+  </sub>
+</p>
 
-### Data Science & Processing
+## Analytical Toolkit
 
-![pandas](assets/toolkit/data/pandas.svg) ![NumPy](assets/toolkit/data/numpy.svg) ![scikit-learn](assets/toolkit/data/scikit-learn.svg) ![PyArrow](assets/toolkit/data/pyarrow.svg)
-![Parquet](assets/toolkit/data/parquet.svg) ![XML](assets/toolkit/data/xml.svg) ![JSON](assets/toolkit/data/json.svg)
+<p align="center">
+  <img src="assets/toolkit/analytical/statistical-analysis.svg" alt="Statistical Analysis">
+  <img src="assets/toolkit/analytical/credit-risk-modeling.svg" alt="Credit Risk Modeling">
+  <img src="assets/toolkit/analytical/exploratory-data-analysis.svg" alt="Exploratory Data Analysis">
+  <img src="assets/toolkit/analytical/financial-modeling.svg" alt="Financial Modeling">
+  <img src="assets/toolkit/analytical/logistic-regression.svg" alt="Logistic Regression">
+  <img src="assets/toolkit/analytical/sensitivity-analysis.svg" alt="Sensitivity Analysis">
+  <img src="assets/toolkit/analytical/feature-engineering.svg" alt="Feature Engineering">
+  <img src="assets/toolkit/analytical/budget-analysis.svg" alt="Budget Analysis">
+  <img src="assets/toolkit/analytical/time-series-analysis.svg" alt="Time-Series Analysis">
+  <img src="assets/toolkit/analytical/demand-analysis.svg" alt="Demand Analysis">
+  <img src="assets/toolkit/analytical/model-validation.svg" alt="Model Validation">
+  <img src="assets/toolkit/analytical/unit-economics.svg" alt="Unit Economics">
+</p>
 
-### Visualization & Business Intelligence
-
-![Excel](assets/toolkit/visualization/excel.svg) ![Tableau](assets/toolkit/visualization/tableau.svg) ![Plotly](assets/toolkit/visualization/plotly.svg) ![Streamlit](assets/toolkit/visualization/streamlit.svg)
-![Matplotlib](assets/toolkit/visualization/matplotlib.svg) ![Seaborn](assets/toolkit/visualization/seaborn.svg) ![Recharts](assets/toolkit/visualization/recharts.svg)
-
-### Development & Workflow
-
-![React](assets/toolkit/workflow/react.svg) ![Node.js](assets/toolkit/workflow/node-js.svg) ![Vite](assets/toolkit/workflow/vite.svg) ![Git](assets/toolkit/workflow/git.svg)
-![GitHub](assets/toolkit/workflow/github.svg) ![Jupyter](assets/toolkit/workflow/jupyter.svg) ![Vercel](assets/toolkit/workflow/vercel.svg)
-
-### Statistical & Analytical Methods
-
-![Exploratory Data Analysis](assets/toolkit/statistics/exploratory-data-analysis.svg) ![Descriptive Statistics](assets/toolkit/statistics/descriptive-statistics.svg) ![Moving Averages](assets/toolkit/statistics/moving-averages.svg)
-![Finite Differences](assets/toolkit/statistics/finite-differences.svg) ![Feature Engineering](assets/toolkit/statistics/feature-engineering.svg) ![Logistic Regression](assets/toolkit/statistics/logistic-regression.svg)
-![Out-of-Time Validation](assets/toolkit/statistics/out-of-time-validation.svg)
-
-### Business & Financial Analytics
-
-![Mortgage Probability-of-Default Modeling](assets/toolkit/finance/mortgage-probability-of-default-modeling.svg) ![Budget Reconciliation](assets/toolkit/finance/budget-reconciliation.svg)
-![Operating-Margin Analysis](assets/toolkit/finance/operating-margin-analysis.svg) ![Demand Analysis](assets/toolkit/finance/demand-analysis.svg)
-![Unit Economics](assets/toolkit/finance/unit-economics.svg) ![Break-even Analysis](assets/toolkit/finance/break-even-analysis.svg)
-![Sensitivity Analysis](assets/toolkit/finance/sensitivity-analysis.svg)
-
-<img src="assets/divider.svg" alt="" width="1200">
+<p align="center">
+  <sub>
+    <img src="assets/toolkit/legend/frost.svg" alt="">&nbsp;Statistical &amp; Analytical Methods<br>
+    <img src="assets/toolkit/legend/sugar.svg" alt="">&nbsp;Business &amp; Financial Analytics
+  </sub>
+</p>
 
 ## Featured Projects
 
-![01](assets/featured/01.svg) **Predictive Modeling & Financial Risk**
-
-### [Freddie Mac Credit Risk](https://github.com/MaiNguyen5306/freddie-mac-credit-risk)
-
-Built a 24-month mortgage default model from Freddie Mac loan data, with leakage checks, out-of-time validation, risk-decile analysis, and simulated model-risk workpapers.
-
-![Python](assets/featured/python.svg) ![scikit-learn](assets/featured/scikit-learn.svg) ![Logistic Regression](assets/featured/logistic-regression.svg) ![Out-of-Time Validation](assets/featured/out-of-time-validation.svg)
-
----
-
-![02](assets/featured/02.svg) **Financial Analytics & Public Data**
-
-### [King County Health Nonprofits](https://github.com/MaiNguyen5306/king-county-health-nonprofits)
-
-Built a balanced panel from IRS Form 990 filings to compare revenue, expenses, operating margins, and financial concentration across King County health nonprofits.
-
-![Python](assets/featured/python.svg) ![Form 990](assets/featured/form-990.svg) ![Balanced Panel](assets/featured/balanced-panel.svg) ![Streamlit](assets/featured/streamlit.svg)
-
----
-
-![03](assets/featured/03.svg) **Business Intelligence & Economic Analysis**
-
-### [Seattle Business License Analysis](https://github.com/MaiNguyen5306/seattle-business-license-analysis)
-
-Analyzed Seattle’s active business licenses by industry, ownership, business age, and ZIP code. Cross-checked SQL results in Excel and published interactive Tableau dashboards.
-
-![MySQL](assets/featured/mysql.svg) ![Excel](assets/featured/excel.svg) ![PivotTables](assets/featured/pivottables.svg) ![Tableau](assets/featured/tableau.svg)
-
-[Explore the Tableau dashboard](https://public.tableau.com/views/seattle_business_license_dashboard/SeattleBusinessLicenseDashboard)
-
----
-
-![04](assets/featured/04.svg) **DubHacks 2026 · Collaborative Project**
-
-### [PrivacyLab](https://github.com/Esmosaku/privacyLab)
-
-Built the Experiment Lab interface and charts around teammates’ fraud-model results, and contributed Strategy Room interface updates and round-outcome logic for the collaborative simulation.
-
-![TypeScript](assets/featured/typescript.svg) ![React](assets/featured/react.svg) ![Recharts](assets/featured/recharts.svg)
-
-[Open the live demo](https://www.makeprivacy.work/)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MaiNguyen5306/freddie-mac-credit-risk">Freddie Mac Credit Risk</a></h3>
+      <p>Built a 24-month mortgage default model from Freddie Mac loan data, with leakage checks, out-of-time validation, and risk-decile analysis.</p>
+      <p><img src="assets/featured/python.svg" alt="Python"> <img src="assets/featured/scikit-learn.svg" alt="scikit-learn"> <img src="assets/featured/logistic-regression.svg" alt="Logistic Regression"></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MaiNguyen5306/king-county-health-nonprofits">King County Health Nonprofits</a></h3>
+      <p>Built a balanced panel from IRS Form 990 filings to compare revenue, expenses, operating margins, and financial concentration across health nonprofits.</p>
+      <p><img src="assets/featured/form-990.svg" alt="Form 990"> <img src="assets/featured/balanced-panel.svg" alt="Balanced Panel"> <img src="assets/featured/streamlit.svg" alt="Streamlit"></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MaiNguyen5306/seattle-business-license-analysis">Seattle Business License Analysis</a></h3>
+      <p>Analyzed Seattle’s active business licenses by industry, ownership, age, and ZIP code, then cross-checked SQL results in Excel and published Tableau dashboards.</p>
+      <p><img src="assets/featured/mysql.svg" alt="MySQL"> <img src="assets/featured/excel.svg" alt="Excel"> <img src="assets/featured/tableau.svg" alt="Tableau"></p>
+      <p><a href="https://public.tableau.com/views/seattle_business_license_dashboard/SeattleBusinessLicenseDashboard">Explore the Tableau dashboard</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Esmosaku/privacyLab">PrivacyLab</a></h3>
+      <p><sub>DubHacks 2026 · Collaborative project</sub></p>
+      <p>Built Experiment Lab charts using teammates’ fraud-model results and contributed interface updates and round-outcome logic to the Strategy Room simulation.</p>
+      <p><img src="assets/featured/typescript.svg" alt="TypeScript"> <img src="assets/featured/react.svg" alt="React"> <img src="assets/featured/recharts.svg" alt="Recharts"></p>
+      <p><a href="https://www.makeprivacy.work/">Open the live demo</a></p>
+    </td>
+  </tr>
+</table>
 
 ## Currently in Progress
 
 - **Ads or Luck?** · Planning a statistical audit of a marketing A/B experiment to estimate conversion lift and quantify uncertainty.
 - **Bakery & Coffee Startup Estimator** · Refining a scenario tool for opening costs, operating reserves, staffing, unit economics, and break-even.
 - **Seattle Central S&A Budget Dashboard** · Continuing a dashboard that compares student activities funding across years and documents fee and enrollment context.
-
-## Contribution Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
-  <img src="assets/contributions-light.svg" alt="Mai Nguyen’s GitHub contributions over the past year, shown as a weekly calendar. Darker matcha squares indicate more activity.">
-</picture>
-
-<p align="center"><em>There is always more to discover.</em></p>

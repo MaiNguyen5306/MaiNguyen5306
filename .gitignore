@@ -1,0 +1,4 @@
+# Keep local notes and the archived banner out of the public profile.
+/DESIGN.md
+/TODO.md
+/assets/banner.svg
