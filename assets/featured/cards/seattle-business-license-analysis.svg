@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="208" viewBox="0 0 420 208" role="img" aria-labelledby="title desc">
+  <title id="title">Seattle Business License Analysis</title>
+  <desc id="desc">Seattle Business License Analysis. Analyzed Seattle’s active business licenses by industry, ownership, age, and ZIP code, then cross-checked SQL results in Excel and published Tableau dashboards. Technologies: MySQL, Excel, Tableau.</desc>
+  <rect x="6" y="6" width="408" height="196" rx="8" fill="#F6F8FA" stroke="#A3577E" stroke-width="1.5"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="25" y="42" font-size="20" font-weight="650" fill="#0969DA">Seattle Business License Analysis</text>
+    <text x="25" y="76" font-size="15" fill="#1F2328">Analyzed Seattle’s active business licenses by</text>
+    <text x="25" y="96" font-size="15" fill="#1F2328">industry, ownership, age, and ZIP code, then</text>
+    <text x="25" y="116" font-size="15" fill="#1F2328">cross-checked SQL results in Excel and published</text>
+    <text x="25" y="136" font-size="15" fill="#1F2328">Tableau dashboards.</text>
+  </g>
+  <g transform="translate(25 168)">
+    <rect x="0.5" y="2" width="55" height="23" rx="11.5" fill="#F4ECF1" stroke="#A3577E" stroke-width="1"></rect>
+    <text x="28" y="18" fill="#3D1530" text-anchor="middle" font-family="system-ui, -apple-system, &#x27;Segoe UI&#x27;, sans-serif" font-size="12" font-weight="650">MySQL</text>
+  </g>
+  <g transform="translate(87 168)">
+    <rect x="0.5" y="2" width="55" height="23" rx="11.5" fill="#F4ECF1" stroke="#A3577E" stroke-width="1"></rect>
+    <text x="28" y="18" fill="#3D1530" text-anchor="middle" font-family="system-ui, -apple-system, &#x27;Segoe UI&#x27;, sans-serif" font-size="12" font-weight="650">Excel</text>
+  </g>
+  <g transform="translate(149 168)">
+    <rect x="0.5" y="2" width="69" height="23" rx="11.5" fill="#F4ECF1" stroke="#A3577E" stroke-width="1"></rect>
+    <text x="35" y="18" fill="#3D1530" text-anchor="middle" font-family="system-ui, -apple-system, &#x27;Segoe UI&#x27;, sans-serif" font-size="12" font-weight="650">Tableau</text>
+  </g>
+</svg>
