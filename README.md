@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/scenic-hero.jpg" alt="Pink wildflowers overlooking green mountain ridges and a cloud-filled valley" width="100%">
-</p>
-
 <h1 align="center">Mai Nguyen</h1>
 <p align="center">
   <strong>Mathematics · Statistics · Data Analytics · Business Analytics · Financial Risk</strong>
