@@ -1,7 +1,5 @@
 <p align="center">
-  <img src="assets/profile-name.svg" alt="Mai Nguyen" width="400">
-</p>
-<p align="center">
+  <img src="assets/profile-name.svg" alt="Mai Nguyen" width="400"><br>
   <img src="assets/divider.svg" alt="" width="1200">
 </p>
 <h3 align="center">Mathematics · Statistics · Data Analytics · Business Analytics · Financial Risk</h3>
