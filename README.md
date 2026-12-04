@@ -44,26 +44,26 @@ Fascinated by patterns, probabilities, and the beautifully irrational nature of 
   </sub>
 </p>
 
-## Analytical Toolkit
+## Analytical Methods
 
 <p align="center">
   <img src="assets/toolkit/analytical/statistical-analysis.svg" alt="Statistical Analysis">
-  <img src="assets/toolkit/analytical/credit-risk-modeling.svg" alt="Credit Risk Modeling">
-  <img src="assets/toolkit/analytical/exploratory-data-analysis.svg" alt="Exploratory Data Analysis">
+  <img src="assets/toolkit/analytical/performance-analysis.svg" alt="Performance Analysis">
+  <img src="assets/toolkit/analytical/eda.svg" alt="EDA">
   <img src="assets/toolkit/analytical/financial-modeling.svg" alt="Financial Modeling">
-  <img src="assets/toolkit/analytical/logistic-regression.svg" alt="Logistic Regression">
+  <img src="assets/toolkit/analytical/data-quality.svg" alt="Data Quality">
   <img src="assets/toolkit/analytical/sensitivity-analysis.svg" alt="Sensitivity Analysis">
-  <img src="assets/toolkit/analytical/feature-engineering.svg" alt="Feature Engineering">
+  <img src="assets/toolkit/analytical/dashboarding.svg" alt="Dashboarding">
   <img src="assets/toolkit/analytical/budget-analysis.svg" alt="Budget Analysis">
-  <img src="assets/toolkit/analytical/time-series-analysis.svg" alt="Time-Series Analysis">
+  <img src="assets/toolkit/analytical/trend-analysis.svg" alt="Trend Analysis">
   <img src="assets/toolkit/analytical/demand-analysis.svg" alt="Demand Analysis">
-  <img src="assets/toolkit/analytical/model-validation.svg" alt="Model Validation">
+  <img src="assets/toolkit/analytical/kpi-reporting.svg" alt="KPI Reporting">
   <img src="assets/toolkit/analytical/unit-economics.svg" alt="Unit Economics">
 </p>
 
 <p align="center">
   <sub>
-    <img src="assets/toolkit/legend/frost.svg" alt="">&nbsp;Statistical &amp; Analytical Methods &nbsp;&nbsp; <img src="assets/toolkit/legend/sugar.svg" alt="">&nbsp;Business &amp; Financial Analytics
+    <img src="assets/toolkit/legend/frost.svg" alt="">&nbsp;Data &amp; Statistics &nbsp;&nbsp; <img src="assets/toolkit/legend/sugar.svg" alt="">&nbsp;Business &amp; Finance
   </sub>
 </p>
 
